@@ -1,0 +1,16 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        'hengli-blue': '#005BBB', // Aproximación al azul de Hengli
+        'hengli-gray': '#f5f5f5',
+      }
+    },
+  },
+  plugins: [],
+}
